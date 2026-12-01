@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calendrier de l'Avent</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Great+Vibes&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="accueil">
+  <canvas id="neige"></canvas>
+  <div id="guirlande"></div>
+
+  <section id="accueil">
+    <img id="a-image" src="photos/accueil.png" alt="">
+    <h1 id="a-titre"></h1>
+    <p id="a-compte"></p>
+    <button id="a-ouvrir">Ouvrir une case</button>
+  </section>
+
+  <main id="app">
+    <section id="grille"></section>
+  </main>
+
+  <div id="modale" class="cachee">
+    <div class="carte">
+      <div class="jour">Jour <span id="m-jour"></span></div>
+      <div id="m-enigme"></div>
+      <div id="m-jeu"></div>
+      <div id="m-indice" class="bloc cachee"></div>
+      <div id="m-reponse" class="bloc cachee"></div>
+      <div class="boutons" id="m-boutons">
+        <button data-action="indice">Un indice</button>
+        <button data-action="reponse">La réponse</button>
+        <button data-action="fermer">Fermer</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast"></div>
+  <div id="confettis"></div>
+
+  <script src="data.js"></script>
+  <script src="jeux.js"></script>
+  <script src="jeux-bois.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
