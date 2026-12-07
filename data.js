@@ -62,7 +62,7 @@ window.CALENDRIER = {
     { enigme: "Je veille près de toi toute la nuit,\nouvre ma petite porte sans faire de bruit.",
       indice: "Je suis à côté du lit.",
       cachette: "Dans ta table de nuit, derrière la petite porte",
-      jeu: { type: "taquin", taille: 4, image: "photos/taquin.jpg",
+      jeu: { type: "taquin", taille: 3, image: "photos/taquin.jpg",
              consigne: "Défi du jour : remets ce beau gosse dans l'ordre !" } },
     /* 13 – Garage */
     { enigme: "J'ai quatre roues et je dors au garage,\nma boîte à gants cache un message.",
