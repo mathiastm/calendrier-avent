@@ -99,9 +99,9 @@ window.CALENDRIER = {
                       "photos/memory-4.jpg", "photos/memory-5.jpg", "photos/memory-6.jpg"],
              consigne: "Défi du jour : retrouve les 6 paires de souvenirs !" } },
     /* 20 – Salon */
-    { enigme: "J'ai des pages mais pas de voix,\nentre deux de mes feuilles, quelque chose pour toi.",
-      indice: "Va voir ton livre préféré.",
-      cachette: "Dans un livre de la bibliothèque" },
+    { enigme: "Devant le canapé je reste bien sagement,\nouvre mon tiroir : une surprise t'attend.",
+      indice: "On pose sur moi la télécommande.",
+      cachette: "Dans un tiroir de la table basse" },
     /* 21 – Cuisine */
     { enigme: "Soupes, pâtes et sauces passent toutes par moi,\nouvre le placard où je dors : une surprise est là.",
       indice: "Poêles et casseroles y font dodo.",
